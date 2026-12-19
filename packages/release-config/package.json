@@ -6,15 +6,15 @@
   "type": "module",
   "main": "index.js",
   "dependencies": {
-    "@semantic-release/changelog": "7.0.0",
-    "@semantic-release/git": "11.0.1",
+    "@semantic-release/changelog": "8.0.0",
+    "@semantic-release/git": "12.0.0",
     "conventional-changelog-conventionalcommits": "10.4.1",
     "semantic-release-monorepo": "8.0.2"
   },
   "devDependencies": {
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.3"
   },
   "peerDependencies": {
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.3"
   }
 }
